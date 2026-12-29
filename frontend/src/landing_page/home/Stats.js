@@ -2,7 +2,7 @@ import React from "react";
 
 function Stats() {
   return (
-    <div className="container p-3 mt-20">
+    <div className="container p-3 mt-5">
       <div className="row p-5">
         <div className="col-6 p-5">
           <h1 className="fs-2 mb-5">Trust with confidence</h1>
@@ -33,11 +33,11 @@ function Stats() {
           <div className="text-center">
             <a href="" className="mx-5" style={{ textDecoration: "none" }}>
               Explore our products{" "}
-              <i class="fa fa-long-arrow-right" aria-hidden="true"></i>
+              <i className="fa fa-long-arrow-right" aria-hidden="true"></i>
             </a>
             <a href="" style={{ textDecoration: "none" }}>
               Try Kite demo{" "}
-              <i class="fa fa-long-arrow-right" aria-hidden="true"></i>
+              <i className="fa fa-long-arrow-right" aria-hidden="true"></i>
             </a>
           </div>
         </div>

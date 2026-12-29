@@ -2,26 +2,31 @@
 
 A full-stack **Zerodha** web application clone built with React, Bootstrap, and Font Awesome (with a dedicated backend folder ready for Node.js/Express API integration).
 
-> **Project Status:** Work in progress — currently building the landing page UI (`Hero` and `Awards` sections completed, remaining sections and backend API scaffolded).
+> **Project Status:** Work in progress — Home, About, Products, and Pricing landing pages are implemented with **React Router** navigation and reusable **`props`**-driven components. `Signup`, `Support`, and the `backend/` API are up next.
 
 ---
 
 ## Features
 
+- **Client-Side Routing (`react-router-dom`)**
+  - `<BrowserRouter>` wrapping persistent `<Navbar />` and `<Footer />` across all views
+  - Instant SPA navigation with `<Link to="...">` (zero full-page reloads)
+  - Catch-all `path="*"` route rendering `NotFound` (404 page)
 - **Home Landing Page** (`src/landing_page/home/`)
-  - `Hero` section with main call-to-action and banner illustration
-  - `Awards` section showcasing asset classes and press logos
-  - `Stats`, `Pricing`, and `Education` sections *(scaffolded)*
-- **Additional Page Scaffolds**
-  - `about/` — `AboutPage`, `Hero`, `Team`
-  - `pricing/` — `PricingPage`, `Hero`, `Brokerage`
-  - `products/` — `Hero`, `LeftSection`, `RightSection`, `Universe`
-  - `signup/` — `Signup`
-  - `support/` — `SupportPage`, `Hero`, `CreateTicket`
+  - Complete sections: `Hero`, `Awards`, `Stats`, `Pricing`, `Education`, and shared `OpenAccount`
+- **About Page** (`src/landing_page/about/`)
+  - `AboutPage` combining `Hero` and `Team`
+- **Products Page** (`src/landing_page/products/`)
+  - `ProductsPage` with `Hero`, `Universe`, and reusable `LeftSection` / `RightSection` components driven by React **`props`** (Kite, Console, Coin, Kite Connect API, Varsity)
+- **Pricing Page** (`src/landing_page/pricing/`)
+  - `PricingPage` combining `Hero`, shared `OpenAccount`, and `Brokerage`
 - **Shared Layout Components**
-  - `Navbar`, `OpenAccount`, `Footer`
+  - `Navbar`, `OpenAccount`, `Footer`, `NotFound`
+- **Upcoming Page Scaffolds**
+  - `signup/` — `Signup` *(placeholder)*
+  - `support/` — `SupportPage` *(placeholder)*, `Hero`, `CreateTicket`
 - **Styling & Icons**
-  - Bootstrap `6.0.0-alpha.2` (explicitly locked to light mode via `data-bs-theme="light"`)
+  - Bootstrap `5.3.3` (CDN, locked to light mode via `data-bs-theme="light"`)
   - Font Awesome `4.7.0` bundled locally in `public/font-awesome/`
 
 ---
@@ -31,7 +36,8 @@ A full-stack **Zerodha** web application clone built with React, Bootstrap, and 
 | Layer | Technology |
 | --- | --- |
 | Frontend | React `19.3.1` (`react-scripts` `5.0.1`) |
-| Styling | Bootstrap `6.0.0-alpha.2` (CDN) |
+| Routing | `react-router-dom` `^7.18.8` |
+| Styling | Bootstrap `5.3.3` (CDN) |
 | Icons | Font Awesome `4.7.0` (local assets) |
 | Backend | *(Planned in `backend/`)* |
 
@@ -49,14 +55,15 @@ ZERODHA4/
 │   │   └── index.html           # App shell (Bootstrap & Font Awesome links)
 │   ├── src/
 │   │   ├── landing_page/
-│   │   │   ├── about/
+│   │   │   ├── about/           # AboutPage, Hero, Team
 │   │   │   ├── home/            # HomePage, Hero, Awards, Stats, Pricing, Education
-│   │   │   ├── pricing/
-│   │   │   ├── products/
-│   │   │   ├── signup/
-│   │   │   ├── support/
+│   │   │   ├── pricing/         # PricingPage, Hero, Brokerage
+│   │   │   ├── products/        # ProductsPage, Hero, LeftSection, RightSection, Universe
+│   │   │   ├── signup/          # Signup (placeholder)
+│   │   │   ├── support/         # SupportPage (placeholder), Hero, CreateTicket
 │   │   │   ├── Footer.js
 │   │   │   ├── Navbar.js
+│   │   │   ├── NotFound.js
 │   │   │   └── OpenAccount.js
 │   │   ├── index.css
 │   │   └── index.js
@@ -102,10 +109,14 @@ The app will open at `http://localhost:3000`.
 
 ## Roadmap
 
-- [x] Project setup (React + Bootstrap + Font Awesome)
-- [x] Home `Hero` and `Awards` sections
-- [ ] Complete `Stats`, `Pricing`, `Education`, `Navbar`, `OpenAccount`, and `Footer` components
-- [ ] Add routing for About, Products, Pricing, Support, and Signup pages
+- [x] Project setup (React + Bootstrap `5.3.3` + Font Awesome)
+- [x] Home page (`Hero`, `Awards`, `Stats`, `Pricing`, `Education`, `OpenAccount`)
+- [x] Shared layout (`Navbar`, `Footer`, `OpenAccount`, `NotFound`)
+- [x] Client-side routing with `react-router-dom`
+- [x] About page (`Hero`, `Team`)
+- [x] Products page (`Hero`, `LeftSection` & `RightSection` with `props`, `Universe`)
+- [x] Pricing page (`Hero`, `OpenAccount`, `Brokerage`)
+- [ ] Complete `Signup` and `Support` pages
 - [ ] Build backend API inside `backend/`
 
 ---

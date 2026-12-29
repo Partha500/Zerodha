@@ -2,7 +2,7 @@
 
 A full-stack **Zerodha** web application clone built with React, Bootstrap, and Font Awesome (with a dedicated backend folder ready for Node.js/Express API integration).
 
-> **Project Status:** Work in progress — Home, About, Products, and Pricing landing pages are implemented with **React Router** navigation and reusable **`props`**-driven components. `Signup`, `Support`, and the `backend/` API are up next.
+> **Project Status:** Work in progress — Home, About, Products, Pricing, and Support landing pages are implemented with **React Router**, reusable **`props`** components, and custom global CSS in `index.css`. `Signup` and the `backend/` API are up next.
 
 ---
 
@@ -22,11 +22,13 @@ A full-stack **Zerodha** web application clone built with React, Bootstrap, and 
   - `PricingPage` combining `Hero`, shared `OpenAccount`, and `Brokerage`
 - **Shared Layout Components**
   - `Navbar`, `OpenAccount`, `Footer`, `NotFound`
+- **Support Page** (`src/landing_page/support/`)
+  - `SupportPage` with full-width `Hero` (`container-fluid` + `#supportHero` custom CSS) and `CreateTicket` grid
 - **Upcoming Page Scaffolds**
   - `signup/` — `Signup` *(placeholder)*
-  - `support/` — `SupportPage` *(placeholder)*, `Hero`, `CreateTicket`
 - **Styling & Icons**
   - Bootstrap `5.3.3` (CDN, locked to light mode via `data-bs-theme="light"`)
+  - Custom global CSS in `src/index.css` (`.nav-link`, `#supportHero`, `#supportWrapper`)
   - Font Awesome `4.7.0` bundled locally in `public/font-awesome/`
 
 ---
@@ -116,7 +118,8 @@ The app will open at `http://localhost:3000`.
 - [x] About page (`Hero`, `Team`)
 - [x] Products page (`Hero`, `LeftSection` & `RightSection` with `props`, `Universe`)
 - [x] Pricing page (`Hero`, `OpenAccount`, `Brokerage`)
-- [ ] Complete `Signup` and `Support` pages
+- [x] Support page (`Hero`, `CreateTicket`) + custom CSS in `index.css`
+- [ ] Complete `Signup` page
 - [ ] Build backend API inside `backend/`
 
 ---

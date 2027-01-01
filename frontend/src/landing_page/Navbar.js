@@ -50,6 +50,11 @@ function Navbar() {
                 </Link>
               </li>
               <li className="nav-item">
+                <Link className="nav-link active" to="/watchlist">
+                  Watchlist
+                </Link>
+              </li>
+              <li className="nav-item">
                 <Link className="nav-link active" to="/support">
                   Support
                 </Link>
